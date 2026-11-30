@@ -4,6 +4,6 @@ require_relative "apiverve_colornamefinder/client"
 
 module APIVerve
   module Colornamefinder
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
